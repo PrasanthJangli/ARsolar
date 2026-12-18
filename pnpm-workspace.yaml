@@ -1,0 +1,5 @@
+
+allowBuilds:
+  esbuild: true
+  canvas: false
+  core-js: false
